@@ -51,4 +51,4 @@
 | Day 26 | [Report](Week-04/Phase1_Week4_Day26.pdf) |
 | Day 27 | [Report](Week-04/Phase1_Week4_Day27.pdf) |
 
-- **Week 4 Practical Delivery Test + Foundations Graduation Capstone** - *to be added as final commit once the test report is finalized*
+- [Week 4 Practical Delivery Test + Foundations Graduation Capstone](Week-04/Phase1_Week4_PracticalTest.pdf)
